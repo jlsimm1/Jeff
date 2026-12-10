@@ -1,8 +1,8 @@
 # Jeffery Simmons
 
-**Founder and AI advisor. I plan software in Claude and build it with Claude Code.**
+**Operations and AI consultant. I plan software in Claude and build it with Claude Code.**
 
-I spent 30+ years founding and running businesses in hospitality, construction and mortgage lending. I now build software the way I ran those companies: decide what matters, ship it, and keep it accountable. Every project below was planned in Claude, built with Claude Code, and put into production through automated test-and-deploy pipelines on GitHub.
+I've spent more than 30 years starting and running businesses in construction, mortgage lending and hospitality. I now run Jeffery, an AI consulting practice, and work as a contractor training and evaluating large language models. I build software the way I ran those companies: decide what matters, ship it, and keep it accountable. Every project below was planned in Claude, built with Claude Code, and put into production through automated test-and-deploy pipelines on GitHub.
 
 The source code for these projects is private. The work itself is live at the links.
 
@@ -34,6 +34,14 @@ The source code for these projects is private. The work itself is live at the li
 - **Every change is reversible.** All work goes through version control, so any change can be undone and redeployed the same way it went out.
 - **Secrets stay out of the code.** Logins and keys live only in the deploy system's secret store, never in a repository.
 - **Backups are part of the job.** Encrypted nightly off-site backups, with a written restore procedure.
+
+## About me
+
+- Founder of Jeffery, an AI consulting practice, since 2025.
+- Generative AI subject matter expert (contract) for Outlier AI and Handshake AI, training and evaluating large language models.
+- Working toward a B.S. and M.S. in Artificial Intelligence in Business (Stark State College, then Arizona State University).
+- U.S. Army Reserve veteran (Automated Logistics Specialist, honorable discharge).
+- Looking for a senior role in operations, AI adoption, project management or consulting.
 
 ## Get in touch
 
